@@ -16,6 +16,13 @@ write what it does
 
 #  Tester.java
 write what it does
->write all the inputs
+**Inputs**
+>"ap", 3
+>"ba", 2
+>"zzz", 5
+>"", 2
+>"app"
+>"apple"
+>"apricot"
 
 # Instructions for Runnng Tests
