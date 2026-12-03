@@ -8,10 +8,14 @@ Compile and Run Instructions:
 
 # File Descriptions
 
-MapAutocomplete
+## MapAutocomplete.java
+write what it does
 
-ArrayLinkedListAutocomplete
+## ArrayLinkedListAutocomplete.java
+write what it does
 
-Tester
+#  Tester.java
+write what it does
+>write all the inputs
 
 # Instructions for Runnng Tests
