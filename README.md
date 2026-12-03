@@ -2,28 +2,29 @@
 Build an autocomplete system in Java using two different data structures. Both versions must store words and their frequencies, find words that begin with a prefix, and return suggestions in the same order.
 
 
-Java Version:
+Java Version 27.0.1
 
-Compile and Run Instructions: 
+Compile and Run Instructions: idrk what this means
 
 # File Descriptions
 
 ## MapAutocomplete.java
-write what it does
+Uses a HashMap<String, Interger> to organize the words and their frequencies.
 
 ## ArrayLinkedListAutocomplete.java
-write what it does\
+Uses an array of singly linked lists to organize the words and their frequencies. Each node contains the variables String word, int frequency, and Node next.
 
 #  Tester.java
-write what it does
+Runs through every test to see if it passes or fails.
 
-**Inputs**
->"ap", 3
->"ba", 2
->"zzz", 5
->"", 2
->"app"
->"apple"
->"apricot"
+**Inputs for each Approach**
+>autocomplete("ap", 3)
+>autocomplete("ba", 2)
+>autocomplete("zzz", 5)
+>autocomplete("", 2)
+>getFrequency("app")
+>selectWord("apple")
+>selectWord("apricot")
 
 # Instructions for Runnng Tests
+Run Tester.java
