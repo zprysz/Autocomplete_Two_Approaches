@@ -15,7 +15,7 @@ Uses a HashMap<String, Interger> to organize the words and their frequencies.
 Uses an array of singly linked lists to organize the words and their frequencies. Each node contains the variables String word, int frequency, and Node next.
 
 #  Tester.java
-Runs through every test to see if it passes or fails.
+Runs through and tests every method to see if they pass or fail.
 
 **Inputs for each Approach**
 >autocomplete("ap", 3)
@@ -27,4 +27,5 @@ Runs through every test to see if it passes or fails.
 >selectWord("apricot")
 
 # Instructions for Runnng Tests
-Run Tester.java
+Run Tester.java.
+The file should show which methods are being tested and whether or not the test passed. At the end it tells you how many total tests were passed.
